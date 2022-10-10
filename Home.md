@@ -1,3 +1,6 @@
+Der DesiteRuleCreator ist ein Werkzeug, welches dem/der Benutzer:in ermöglichen soll schnell Datenstrukturen für BIM Modelle zu beschreiben<br> und daraus verschiedene Vorlagen für Softwaretools zu entwerfen. <br>
+Hauptfokus liegt hierbei vor allem auf der semantischen Modellprüfung für Desite MD Pro. <br>
+<br>
 Grundlegend gibt es 4 verschiedene Elemente im DRC
 1. [Objekte](https://github.com/c-mellueh/desiteRuleCreator/wiki/Objekte)
 2. [PropertySets](https://github.com/c-mellueh/desiteRuleCreator/wiki/PropertySets)
