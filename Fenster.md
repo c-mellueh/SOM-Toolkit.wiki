@@ -16,7 +16,7 @@ Durch Klicken auf ein Objekt, wird das PropertySet Widget aktiviert.
 <br> Hier können neue PropertySets hinzugefügt und modifiziert werden. <br>
 Die linke Spalte des PropertySet Widgets zeigt Hierbei die PropertySets an, welche das Objekt besitzt. <br>
 Die rechte Spalte ist eine Vorschau der Attribute, die dem ausgewählten PropertySet zugewiesen sind. <br>
-Um die Attribute zu bearbeiten ist ein **Doppelklick ** auf das PropertySet- oder Attribut-Element notwendig. <br>
+Um die Attribute zu bearbeiten ist ein Doppelklick auf das PropertySet- oder Attribut-Element notwendig. <br>
 Dadurch öffnet sich das PropertySet Fenster <br>
 <br>
 
@@ -38,8 +38,14 @@ Falls ein Attribut mehr als nur einen Möglichen Wert annehmen darf, können mit
 Das Seperate Element erlaubt eine Trennung von Eingefügten Text (Strg+V) anhand des Seperator Wertes. <br>
 
 ## Data Type Dropdown
-Dieses gibt an welchen Datentyp das Attribut annimmt. Zur Auswahl stehen: <br>
+gibt an, welchen Datentyp das Attribut annimmt. Zur Auswahl stehen: <br>
 * xs:string   -> Text
 * xs:bool     -> Ja/Nein
 * xs:double   -> Dezimalzahl
 * xs:int      -> Ganzzahl
+
+## Value Type Dropdown
+gibt an, welchen Typ die Wertvorgaben annehmen. Zur Auswahl stehen: <br>
+* List -> Attribut darf nur Attribute Values Entsprechen
+* Range -> Attribut muss im Wertebereich der Attribute Values liegen
+* Format -> Attribut muss der/den Regular Expressions in den Attribute Values entsprechen
