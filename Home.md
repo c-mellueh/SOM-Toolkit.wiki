@@ -1,4 +1,3 @@
-# Desite Rule Creator Basics
 Grundlegend gibt es 4 verschiedene Elemente im DRC
 1. [Objekte](https://github.com/c-mellueh/desiteRuleCreator/wiki/Objekte)
 2. [PropertySets](https://github.com/c-mellueh/desiteRuleCreator/wiki/PropertySets)
