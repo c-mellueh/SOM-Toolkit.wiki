@@ -1,4 +1,3 @@
-# Predefined PropertySets
 <img src="https://user-images.githubusercontent.com/74136980/194985688-e473df47-aa84-4699-896d-5c4c946f6b6a.png" width = "800"> <br><br>
 Wird ein Predefined PropertySet in der Übersicht erstellt, so ist es im Anschluss als Vorlage vorhanden. <br>
 Bei der Erstellung von Neuen Objekten und PropertySets wird es nun vorgeschlagen: <br><br>
