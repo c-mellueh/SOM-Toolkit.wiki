@@ -1,6 +1,6 @@
 PropertySets können direkt Objekten zugeordnet werden oder ohne Objektzuordnung existieren. <br>
 Objekten zugeordnete PropertySets werden über das [PropertySet Widget](https://github.com/c-mellueh/desiteRuleCreator/wiki/Fenster#propertyset-widget) ausgewählt. <br>
-Wenn PropertySets nicht direkt einem Objekt zugeordnet sind, sondern nur als Vorlage für weiter PropertySets gelten, handelt es sich um Predefined PropertySets. <br>
+Wenn PropertySets nicht direkt einem Objekt zugeordnet sind, sondern nur als Vorlage für weiter PropertySets gelten, handelt es sich um [Predefined PropertySets](https://github.com/c-mellueh/desiteRuleCreator/wiki/Predefined-PropertySets). <br>
 Diese werden über die Menüleiste im [MainView](https://github.com/c-mellueh/desiteRuleCreator/wiki/Fenster#mainview) unter "Predefined Psets" ausgewählt.<br>
 
 # PropertySet Fenster
