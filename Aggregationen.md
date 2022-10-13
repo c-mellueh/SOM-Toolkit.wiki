@@ -1,6 +1,6 @@
 Die Aggregationsansichten können im MainView über die Menüleiste aufgerufen werden. <br>
 Hierbei sollen grundlegende Beziehung zwischen Objekten dargestellt werden. <br>
-Der Fokus liegt hierbei auf <br>
+Der Fokus liegt auf <br>
 * Bauwerksstruktur (Aggregation)
 * Vererbung <br>
 
