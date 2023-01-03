@@ -1,6 +1,5 @@
-# Home
-* [Übersicht][home]
-  - [Fenster] [windows]
+# [Übersicht][home]
+* [Fenster][windows]
 * [Objekte][objekte]
 * [Property Sets][psets]
   - [Predefined Property Sets][predef_psets]
