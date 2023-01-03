@@ -4,7 +4,7 @@
 * [Property Sets][psets]
   - [Predefined Property Sets][predef_psets]
 * [Aggregation][aggregation]
-* [Mapping] [mapping]
+* [Mapping][mapping]
 
 
 [home]: https://github.com/c-mellueh/SOM-GUI/wiki
