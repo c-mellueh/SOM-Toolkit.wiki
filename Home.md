@@ -1,8 +1,8 @@
 Das SOM GUI ist ein Werkzeug, welches dem/der Benutzer:in ermöglichen soll schnell Datenstrukturen für BIM Modelle zu beschreiben<br> und daraus verschiedene Vorlagen für Softwaretools zu entwerfen. <br>
 Hauptfokus liegt hierbei vor allem auf der semantischen Modellprüfung für Desite MD Pro. <br>
 <br>
+Das SOM GUI ist eine grafische Benutzeroberfläche für den [SOMcreator](https://github.com/c-mellueh/SOMcreator)
 
 Nach Start des Programms gelangt man in den [MainView](https://github.com/c-mellueh/desiteRuleCreator/wiki/Fenster#mainview):
 ![grafik](https://user-images.githubusercontent.com/74136980/194853307-d520a29a-b5cd-456f-9fb2-6886eaee69f0.png)
 Von dort aus lassen sich Objekte und PropertySets bearbeiten.
-
