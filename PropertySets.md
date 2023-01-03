@@ -1,3 +1,5 @@
+Jede PropertySet Vorgabe besteht aus Attribut Vorgaben.
+Diese werden im PropertySet Fenster modifiziert.
 PropertySets können direkt Objekten zugeordnet werden oder ohne Objektzuordnung existieren. <br>
 Objekten zugeordnete PropertySets werden über das [PropertySet Widget](https://github.com/c-mellueh/desiteRuleCreator/wiki/Fenster#propertyset-widget) ausgewählt. <br>
 Wenn PropertySets nicht direkt einem Objekt zugeordnet sind, sondern nur als Vorlage für weiter PropertySets gelten, handelt es sich um [Predefined PropertySets](https://github.com/c-mellueh/desiteRuleCreator/wiki/Predefined-PropertySets). <br>
