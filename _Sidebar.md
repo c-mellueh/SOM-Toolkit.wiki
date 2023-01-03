@@ -1,11 +1,17 @@
-# Overview
-* [Overview][home]
-  - 
+# Home
+* [Übersicht][home]
+  - [Fenster] [windows]
 * [Objekte][objekte]
 * [Property Sets][psets]
   - [Predefined Property Sets][predef_psets]
+* [Aggregation][aggregation]
+* [Mapping] [mapping]
+
 
 [home]: https://github.com/c-mellueh/SOM-GUI/wiki
 [objekte]: https://github.com/c-mellueh/SOM-GUI/wiki/Objekte
 [psets]: https://github.com/c-mellueh/SOM-GUI/wiki/PropertySets
 [predef_psets]: https://github.com/c-mellueh/SOM-GUI/wiki/Predefined-PropertySets
+[windows]: https://github.com/c-mellueh/SOM-GUI/wiki/Fenster
+[aggregation]: https://github.com/c-mellueh/SOM-GUI/wiki/Aggregationen
+[mapping]: https://github.com/c-mellueh/SOM-GUI/wiki/Mapping
