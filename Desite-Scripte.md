@@ -8,5 +8,10 @@ Diese werden nach Ausführung des Scriptes in die richtigen Propertysets "versch
 
 # Building Structure Script
 Um die geforderte Aggregationsstruktur umzusetzen wird intensiv mit IfcGroup gearbeitet. Damit die Bauwerksstruktur nicht händisch erstellt werden muss, wurde das [create_building_structure](https://github.com/c-mellueh/SOM-GUI/blob/master/desiteScripts/create_building_structure.js) Script erstellt. <br>
-
+Damit die Bauwerksstruktur erfolgreich erstellt werden kann, benötigt jedes Element ein Gruppenattribut (in der Regel Gruppierung:idGruppe). <br>
+Dieses folgt dem Schema "Abkürzung_Lokalisierung_Abkürzung_Lokalisierung_*" <br>
+Neben dem Script muss auch eine Abkürzungsdatei generiert werden.<br>
+Hierfür muss im Desite Projektordner ein Unterordner "DB_scripts" erstellt werden. <br>
+Anschließend wird die Abkürzungsdatei erzeugt und unter dem Namen "abkuerzungen.json" in den Unterordner "DB_scripts" eingefügt. <br>
+<img width="601" alt="image" src="https://user-images.githubusercontent.com/74136980/227135760-0973399c-1b40-4dbe-894f-2b3232a52c71.png"> <br>
 
