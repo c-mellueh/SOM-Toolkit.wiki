@@ -5,7 +5,7 @@
   - [Predefined Property Sets][predef_psets]
 * [Aggregation][aggregation]
 * [Mapping][mapping]
-
+* [Scripte][scripte]
 
 [home]: https://github.com/c-mellueh/SOM-GUI/wiki
 [objekte]: https://github.com/c-mellueh/SOM-GUI/wiki/Objekte
@@ -14,3 +14,4 @@
 [windows]: https://github.com/c-mellueh/SOM-GUI/wiki/Fenster
 [aggregation]: https://github.com/c-mellueh/SOM-GUI/wiki/Aggregationen
 [mapping]: https://github.com/c-mellueh/SOM-GUI/wiki/Mapping
+[scripte]: https://github.com/c-mellueh/SOM-GUI/wiki/Desite-Scripte
