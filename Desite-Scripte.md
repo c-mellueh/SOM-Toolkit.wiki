@@ -16,5 +16,6 @@ Anschließend wird die Abkürzungsdatei erzeugt und unter dem Namen "abkuerzunge
 <img width="601" alt="image" src="https://user-images.githubusercontent.com/74136980/227135760-0973399c-1b40-4dbe-894f-2b3232a52c71.png"> <br>
 
 Das Script "bookmark_scripts.js" muss in Desite Importiert und ausgeführt werden. <br>
-Im Anschluss können die Lesezeichen aus der "bookmarks.bkxml" in Desite eingelesen werden.
+Im Anschluss können die Lesezeichen aus der "bookmarks.bkxml" in Desite eingelesen werden:
+<img width="601" alt="image" src="https://user-images.githubusercontent.com/74136980/228822669-84299f34-05de-4ca0-ad37-5133f63f9b2b.png">
 
