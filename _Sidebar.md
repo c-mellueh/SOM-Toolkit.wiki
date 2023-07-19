@@ -1,14 +1,14 @@
 # [Übersicht][home]
 * [Fenster][windows]
-* [Objekt Vorgaben][objekte]
-* [Attribut Vorgaben][psets]
+* [Objektvorgaben][objekte]
+* [Attributvorgaben][psets]
   - [Predefined Property Sets][predef_psets]
 * [Aggregation][aggregation]
 * [Mapping][mapping]
 * [Scripte][scripte]
 
 [home]: https://github.com/c-mellueh/SOM-GUI/wiki
-[objekte]: https://github.com/c-mellueh/SOM-GUI/wiki/Objekte
+[objekte]:https://github.com/c-mellueh/SOM-Toolkit/wiki/Objektvorgaben
 [psets]: https://github.com/c-mellueh/SOM-GUI/wiki/PropertySets
 [predef_psets]: https://github.com/c-mellueh/SOM-GUI/wiki/Predefined-PropertySets
 [windows]: https://github.com/c-mellueh/SOM-GUI/wiki/Fenster
