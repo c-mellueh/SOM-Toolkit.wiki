@@ -1,7 +1,7 @@
 # [Übersicht][home]
 * [Fenster][windows]
 * [Objekt Vorgaben][objekte]
-* [Attributvorgaben Vorgaben][psets]
+* [Attribut Vorgaben][psets]
   - [Predefined Property Sets][predef_psets]
 * [Aggregation][aggregation]
 * [Mapping][mapping]
